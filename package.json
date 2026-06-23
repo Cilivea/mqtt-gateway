@@ -1,15 +1,16 @@
 {
-    "name": "mqtt-gateway",
-    "module": "index.ts",
-    "type": "module",
-    "private": true,
-    "devDependencies": {
-        "@types/bun": "latest"
-    },
-    "peerDependencies": {
-        "typescript": "^5"
-    },
-    "dependencies": {
-        "cil-gw": "https://github.com/Cilivea/cil-gw.git"
-    }
+  "name": "mqtt-gateway",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@cilivea/cil-gw": "workspace:*",
+    "aedes": "^1.0.2"
+  }
 }
